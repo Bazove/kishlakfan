@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кишлак — фан-сайт</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Rubik+Mono+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="#top" aria-label="Kishlak">к.</a>
+  <nav>
+    <a href="#about" data-i18n="nav_about"></a>
+    <a href="#tracks" data-i18n="nav_tracks"></a>
+    <a href="#albums" data-i18n="nav_albums"></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-lang="ru">RU</button>
+    <button data-lang="en">EN</button>
+    <button data-lang="kk">KK</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="where" data-i18n="where"></p>
+      <h1 data-i18n="name"></h1>
+      <p class="tag" data-i18n="tag"></p>
+      <a class="cta" href="#tracks" data-i18n="cta"></a>
+    </div>
+    <figure class="shot">
+      <img src="https://img.rl0.ru/afisha/e1200x1200i/daily.afisha.ru/uploads/images/a/fc/afc14c6305cef34b43892e30b65b7ac1.jpg" referrerpolicy="no-referrer" alt="">
+      <span class="tape" aria-hidden="true">11:11</span>
+    </figure>
+  </section>
+  <div class="ticker" aria-hidden="true"><div>
+    <span>эмо-рэп</span><span>рэп-рок</span><span>lo-fi</span><span>11:11</span><span>Североморск</span>
+    <span>эмо-рэп</span><span>рэп-рок</span><span>lo-fi</span><span>11:11</span><span>Североморск</span>
+  </div></div>
+
+  <section id="about" class="about">
+    <h2 data-i18n="about_h"></h2>
+    <div class="cols">
+      <p class="lead" data-i18n="p1"></p>
+      <p data-i18n="p2"></p>
+      <p data-i18n="p3"></p>
+      <p data-i18n="p4"></p>
+    </div>
+    <div class="fact">
+      <button id="factBtn" data-i18n="fact_btn"></button>
+      <p id="factOut" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="path" class="path">
+    <h2 data-i18n="path_h"></h2>
+    <ol class="line">
+      <li><b>1998</b><p data-i18n="t1"></p></li>
+      <li><b>2013</b><p data-i18n="t2"></p></li>
+      <li><b data-i18n="y3"></b><p data-i18n="t7"></p></li>
+      <li><b>2020</b><p data-i18n="t3"></p></li>
+      <li><b>2023</b><p data-i18n="t4"></p></li>
+      <li><b>2025</b><p data-i18n="t5"></p></li>
+      <li><b>2026</b><p data-i18n="t6"></p></li>
+    </ol>
+  </section>
+
+  <section id="tracks" class="tracks">
+    <h2 data-i18n="tracks_h"></h2>
+    <p class="note" data-i18n="tracks_note"></p>
+    <div id="trackList"></div>
+  </section>
+
+  <section id="albums" class="albums">
+    <h2 data-i18n="albums_h"></h2>
+    <p class="note" data-i18n="tap"></p>
+    <div id="albumList"></div>
+  </section>
+</main>
+<dialog id="albumDlg"></dialog>
+
+<footer>
+  <p data-i18n="foot"></p>
+  <p class="by" data-i18n="by"></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
